@@ -1,0 +1,16 @@
+=== STUDENT GRADE CALCULATOR ===
+Enter student name: Enter number of subjects: Enter marks for subject 1 (0-100): Enter marks for subject 2 (0-100):   Invalid: value must be between 0 and 100. Try again.
+Enter marks for subject 2 (0-100):   Invalid: please enter a whole number. Try again.
+Enter marks for subject 2 (0-100): Enter marks for subject 3 (0-100): 
+========== REPORT CARD ==========
+Student Name   : Asha
+---------------------------------
+Subject 1      :  85 / 100
+Subject 2      :  90 / 100
+Subject 3      :  82 / 100
+---------------------------------
+Total Marks    : 257 / 300
+Average        : 85.67%
+Grade          : B
+Result         : PASS
+=================================
